@@ -1,0 +1,1 @@
+{"name":"plugins-marketplace-sources-selector-e2e","owner":{"name":"Nouter QA"},"plugins":[{"name":"selector-main-kit","source":"./selector-main-kit","description":"Test plugin from the default branch of the selector repository."}]}
